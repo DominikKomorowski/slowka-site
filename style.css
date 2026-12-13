@@ -1,0 +1,16 @@
+:root{color-scheme:light}
+body{margin:0;background:#f7f4ed;color:#232838;font:18px/1.65 "New York",Georgia,"Times New Roman",serif;
+  background-image:radial-gradient(circle at 12px 12px,rgba(31,78,156,.07) 3px,transparent 3.5px);background-size:46px 40px}
+main{max-width:720px;margin:0 auto;padding:44px 22px 80px}
+.card{background:#fff;border-radius:22px;padding:6px 26px 22px;box-shadow:0 5px 0 rgba(20,52,110,.12);border:1px solid rgba(31,78,156,.18)}
+h1{font-size:2.3em;margin:.3em 0;color:#14346e;letter-spacing:.02em}
+h2{margin-top:1.8em;color:#1f4e9c}
+a{color:#1f4e9c}
+nav{display:flex;gap:18px;margin-bottom:24px;font-weight:600;font-family:-apple-system,sans-serif;font-size:.9em}
+.tiles{display:flex;gap:6px;margin:10px 0 4px}
+.tiles span{width:42px;height:42px;display:grid;place-items:center;background:#fff;border:2px solid rgba(31,78,156,.5);
+  border-radius:9px;box-shadow:0 4px 0 #c7c9cf;font-weight:700;color:#14346e;font-size:22px}
+.tiles span.b{background:#1f4e9c;color:#fff;box-shadow:0 4px 0 #14346e;border-color:#fff6}
+.lang{opacity:.7;font-size:.9em}
+hr{border:0;border-top:1px solid rgba(31,78,156,.2);margin:44px 0}
+small{opacity:.65}
