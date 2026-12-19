@@ -1,0 +1,14 @@
+{
+ "format": 1,
+ "app": "slowka",
+ "packs": {
+  "pl": {
+   "version": 1,
+   "file": "pl-1.json",
+   "sha256": "feb43d25ba85d12e2c51bbd035631ca6f95fb899f97af093b78b63fac55ebc0e",
+   "size": 2747,
+   "signature": "EKxyf+Ctg1EoifoOd6/Jg3YXQJeT9PSqtZ+GNMXbngNXC6d4ywd7uPJ5h+sMXtSEuXmWrsK/GBIjAQbmWz8QDw==",
+   "minBuild": 21
+  }
+ }
+}
