@@ -3,11 +3,19 @@
  "app": "slowka",
  "packs": {
   "pl": {
+   "version": 2,
+   "file": "pl-2.json",
+   "sha256": "b5e10c77411cdaf4fa4b8fe145c28e3edbd73d6155f4acd5245f6be9538b5404",
+   "size": 7819,
+   "signature": "JLkpYtCFR65u3wfkTOV0LYGEnjguGdOQaswEYNw2UUtAjJRbhprmxtxZPsuhpvl8NuUxhyWlNljkQ2X7EobJAA==",
+   "minBuild": 21
+  },
+  "en": {
    "version": 1,
-   "file": "pl-1.json",
-   "sha256": "feb43d25ba85d12e2c51bbd035631ca6f95fb899f97af093b78b63fac55ebc0e",
-   "size": 2747,
-   "signature": "EKxyf+Ctg1EoifoOd6/Jg3YXQJeT9PSqtZ+GNMXbngNXC6d4ywd7uPJ5h+sMXtSEuXmWrsK/GBIjAQbmWz8QDw==",
+   "file": "en-1.json",
+   "sha256": "8bf29d3bde8af6cd648a01084f615e91c8747fae7c86e68119d08563790bd955",
+   "size": 6967,
+   "signature": "TYUudHEwJ7EnfOTDXe68w1w+TvhosQ4zXaG1uG0HAaNNiYiBMXDDVuEHgOr0HkK2PwpDGe4NaemKcxVfIKR8DA==",
    "minBuild": 21
   }
  }
